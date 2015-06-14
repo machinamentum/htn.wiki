@@ -3,4 +3,8 @@ These are the currently supported cross-compilation targets. The corresponding l
 * i386-linux-gnu
 * i386-apple-darwin
 
+Supported but lacking a corresponding libhtn:
+
+* arm-none-eabi
+
 Note: on Apple machines, the compiler will be built to use the system's assembler by default unless i386-apple-darwin-as is located in the install directory.
