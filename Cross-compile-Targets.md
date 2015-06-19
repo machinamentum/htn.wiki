@@ -2,6 +2,7 @@ These are the currently supported cross-compilation targets. The corresponding l
 
 * i386-linux-gnu
 * i386-apple-darwin
+* arm-vita-eabi (partial)
 
 Supported but lacking a corresponding libhtn:
 
