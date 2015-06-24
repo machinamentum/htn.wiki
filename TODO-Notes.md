@@ -5,6 +5,7 @@ The compiler overall will aim to target as many CPU's and OS' as possible within
 ***
 ##TODO
 * HTN language specification and base implementation stuff
+* floating point stuff
 * libhtn implementation (replaces libc where applicable (OS X requires libSystem.dylib/libc to be linked into executables))
 * 6502 re-implementation (prerequisite: a GNU as patched for 6502 support or implement a elf16-6502 assembler with 16bit ELF relocations)
 
